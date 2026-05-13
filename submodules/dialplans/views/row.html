@@ -1,0 +1,46 @@
+<div class="grid-row" data-id="{{id}}" data-search="{{description}} {{id}}">
+	<div class="dialplans-cells">
+		
+		<!-- PATTERN DIALPLAN -->
+		<div class="number grid-cell centered">
+			{{pattern}}
+		</div>
+
+		<!-- DESCRIPTION DIALPLAN -->
+		{{#if description}}
+		<div class="name grid-cell">
+			{{description}}
+		</div>
+		{{else}}
+		<div class="name grid-cell">
+			-
+		</div>
+		{{/if}}
+
+		<!-- PREFIX DIALPLAN -->
+		{{#if prefix}}
+		<div class="name grid-cell">
+			{{prefix}}
+		</div>
+		{{else}}
+		<div class="name grid-cell">
+			-
+		</div>
+		{{/if}}
+
+		<!-- SUFFIX DIALPLAN -->
+		{{#if suffix}}
+		<div class="owner grid-cell">
+			{{suffix}}
+		</div>
+		{{else}}
+		<div class="owner grid-cell">
+			-
+		</div>
+		{{/if}}
+
+		<div class="edit grid-cell centered">
+			<i class="fa fa-wrench settings"></i>
+		</div>
+	</div>
+</div>

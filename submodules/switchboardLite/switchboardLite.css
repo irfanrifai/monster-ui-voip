@@ -1,0 +1,429 @@
+/*div.results-wrapper {*/
+/* comply voip app */
+
+/* === end ==== */
+
+/* div.content-row { */
+
+/*#switchboard_lite_wrapper .content-row {*/
+	/*display: flex;*/
+	/*flex-direction: row;*/
+/*}*/
+
+
+#switchboard_lite_wrapper .content-row .results-wrapper {
+	width: 100%;
+	display:flex;
+	flex-wrap: wrap;
+	flex-direction: row;
+}
+
+#switchboard_lite_wrapper .content-row .devices-col {
+	position: relative;
+	width: auto;
+	min-width: 70%;
+}
+
+#switchboard_lite_wrapper .activity_toggle {
+	position: relative;
+	float: left;
+	font-size: large;
+}
+
+#switchboard_lite_wrapper .activity_outer_box {
+    -webkit-transition: width 1s ease;
+    -moz-transition: width 1s ease;
+    -o-transition: width 1s ease;
+    transition: width 1s ease;
+
+    width: 350px;
+	border: 1px solid lightgrey;
+	height: 63vh;
+	/*overflow: auto;*/
+}
+
+#switchboard_lite_wrapper .smashed-horizontally {
+	width: 15px;
+	height: 15px;
+	animation: fadeout 2.0s linear;
+}
+
+#switchboard_lite_wrapper .activity_header {
+	/* border: 1px solid grey; */
+	padding: 0px 10px 0px 10px;
+}
+
+#switchboard_lite_wrapper .activity_log_box {
+	box-sizing: border-box;
+	background-color: #ededed;
+	/* border: 1px solid grey; */
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper .device {
+	position: relative;
+  	width: 180px;
+  	height: 90px;
+  	/*border: 2px solid #BFBFBF;*/
+  	/*background-color: white;*/
+	background-color: #eee;
+  	/*box-shadow: 3px 3px 2px #aaaaaa;*/
+  	border-radius: 8px;
+  	border: 1px solid #dcdcdc;
+  	margin: 3px;
+}
+
+#switchboard_lite_wrapper span.device_name {
+	font-size: smaller;
+	font-weight: bold;
+	/* color: rgb(0, 6, 128); */
+	/* border: 1px solid purple; */
+}
+
+#switchboard_lite_wrapper .device_sidepanel {
+	cursor: pointer;
+	position: absolute;	
+	margin-right: auto;
+	width: 12px;
+	height: 100%;
+	background-color: #33DB24;
+	border-top-left-radius: 8px;
+	border-bottom-left-radius: 8px;
+	border-right: 1px solid black;
+	/* pointer-events: auto; */
+	z-index: 0;
+}
+
+
+#switchboard_lite_wrapper .flasher {
+	background-color: red;
+	z-index: 1;
+}
+
+
+#switchboard_lite_wrapper .led {
+	position: absolute;	
+	margin-top: 10px;
+	margin-left: 2px;
+	margin-right: auto;
+	width: 7px;
+	height: 22px;
+	border-radius: 2px;
+	border: 1px solid grey;
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper .call_indicator {
+	cursor: pointer;
+	background-color: yellow;
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper i.call_direction {
+	color: yellow;
+	/*
+	font-size: medium;
+	margin-left: 5px;
+	*/
+	/* display: none; */
+	transform: rotate(45deg);
+}
+
+#switchboard_lite_wrapper .direction_box {
+	cursor: pointer;
+	position: absolute;
+	right: 0;
+	top: 0;
+	padding: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+	background-color: white;
+	/* color: white; */
+	border-bottom: 1px solid grey;
+	border-left: 1px solid grey;
+	border-top-right-radius: 8px;
+	border-bottom-left-radius: 8px;
+	font-size: large;
+	z-index: 0;
+	/* animation: blinker 4s linear infinite; */
+}
+
+#switchboard_lite_wrapper .call_timer {
+	display: none;
+}
+
+#switchboard_lite_wrapper .device_owner {
+	font-size: smaller;
+	font-weight: lighter;
+	color: #444;
+}
+
+#switchboard_lite_wrapper .remote_status {
+	font-size: small;
+	font-style: italic;
+	font-weight: bold;
+	text-decoration: underline;
+	margin-right: 5px;
+}
+
+#switchboard_lite_wrapper .remote_name {
+	font-style: bold;
+}
+
+#switchboard_lite_wrapper .remote_number {
+	color: darkblue;
+}
+
+#switchboard_lite_wrapper .hotdesk_role {
+	font-size: x-small;
+	font-weight: lighter;
+}
+
+#switchboard_lite_wrapper .dev_status {
+	margin-left: auto;
+	margin-right: 24px;
+	float: right;
+	font-size: medium;
+	font-style: italic;
+	font-weight: bold;
+}
+
+#switchboard_lite_wrapper .device_slot {
+	cursor: pointer;
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	padding: 2px;
+	padding-left: 5px;
+	padding-right: 5px;
+	/* background-color: red; */
+	color: white;
+	border-top: 1px solid black;
+	border-left: 1px solid black;
+	border-top-left-radius: 8px;
+	border-bottom-right-radius: 8px;
+	font-size: small;
+	z-index: 0;
+	/* animation: blinker 4s linear infinite; */
+}
+
+#switchboard_lite_wrapper .ext_active {
+	background-color: #062409;
+}
+
+#switchboard_lite_wrapper .ext_override {
+	background-color: grey;
+	/* text-decoration: line-through; */
+	font-size: small;
+	color: white;
+	padding-bottom: 0px;
+	padding-top: 0px;
+	opacity: 60%;
+}
+
+#switchboard_lite_wrapper .hotdesk {
+	font-size: small;
+	color: white;
+	background-color: blue;
+	/* background-color: royalblue; */
+	cursor: pointer;
+	position: absolute;
+	right: 0;
+	padding: 1px;
+	padding-left: 5px;
+	padding-right: 5px;
+	border-left: 1px solid black;
+	border-top: 1px solid black;
+	border-bottom: 1px solid black;
+	border-top-left-radius: 8px;
+	border-bottom-left-radius: 8px;
+	z-index: 0;
+	animation: blinker 4s linear infinite;
+}
+
+#switchboard_lite_wrapper .hotdesk_slot0 {
+	bottom: 22px;
+}
+
+#switchboard_lite_wrapper .hotdesk_slot1 {
+	bottom: 47px;
+}
+
+#switchboard_lite_wrapper .hotdesk_slot2 {
+	bottom: 65px;
+}
+
+#switchboard_lite_wrapper .pickup {
+	font-weight: bold;
+	cursor: pointer;
+	pointer-events: auto;
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper .device {
+	font-weight: bold;
+	cursor: pointer;
+	pointer-events: auto;
+	z-index: 0;
+}
+
+/*.device:hover {
+	background-color: #bbe805;
+	font-weight: bolder;
+}
+*/
+
+#switchboard_lite_wrapper .device_hidden {
+	display: block;
+}
+
+/*  /////////////////////////// */
+
+#switchboard_lite_wrapper .parked-call {
+	position: relative;
+  	width: 300px;
+  	/* height: 60px; */
+  	border: 2px solid #BFBFBF;
+  	background-color: white;
+  	box-shadow: 3px 3px 2px #aaaaaa;
+  	border-radius: 8px;
+  	border: 1px solid grey;
+  	margin: 10px;
+}
+
+#switchboard_lite_wrapper .callinfo {
+	margin-left: auto;
+  	padding: 10px 10px 10px 19px;
+	/* position: absolute; */
+	pointer-events: none;
+}
+
+#switchboard_lite_wrapper .parked-call_caller {
+	font-size: medium;
+	font-weight: bold;
+	color: purple;
+	/* border: 1px solid purple; */
+}
+
+#switchboard_lite_wrapper .parked-call_sidepanel {
+	cursor: pointer;
+	position: absolute;	
+	margin-right: auto;
+	width: 12px;
+	height: 100%;
+	background-color: red;
+	border-top-left-radius: 8px;
+	border-bottom-left-radius: 8px;
+	border-right: 1px solid black;
+	/* pointer-events: auto; */
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper .parked-call_indicator {
+	cursor: pointer;
+	position: absolute;	
+	margin-top: 10px;
+	margin-left: 2px;
+	margin-right: auto;
+	width: 8px;
+	height: 20%;
+	background-color: yellow;
+	border-radius: 2px;
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper .parked-call_slot {
+	cursor: pointer;
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	padding: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+	background-color: red;
+	color: white;
+	border-top: 1px solid black;
+	border-left: 1px solid black;
+	border-top-left-radius: 8px;
+	border-bottom-right-radius: 8px;
+	font-size: large;
+	z-index: 0;
+	animation: blinker 4s linear infinite;
+}
+
+#switchboard_lite_wrapper i.indicator_icon {
+	font-size: medium;
+	margin-left: 5px;
+	margin-right: 5px;
+	/* display: none; */
+}
+
+#switchboard_lite_wrapper .pickup {
+	font-weight: bold;
+	cursor: pointer;
+	pointer-events: auto;
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper .call-parker {
+	font-weight: bold;
+	cursor: pointer;
+	pointer-events: auto;
+	z-index: 0;
+}
+
+#switchboard_lite_wrapper .call-parker_hidden {
+	display: none;
+}
+
+#switchboard_lite_wrapper .parked-call:nth-child(odd) .parked-call_sidepanel {
+	transform: translateZ(0);
+	animation: blinker 5s linear infinite;
+}
+
+#switchboard_lite_wrapper .parked-call:nth-child(even) .parked-call_sidepanel {
+	transform: translateZ(0);
+	animation: blinker 4s linear infinite;
+}
+
+#switchboard_lite_wrapper .parked-call:nth-child(3n) .parked-call_sidepanel {
+	transform: translateZ(0);
+	animation: blinker 4.5s linear infinite;
+}
+
+#switchboard_lite_wrapper .ringing {
+	animation: blinker 0.5s linear infinite;
+	background-color: red;
+}
+
+#switchboard_lite_wrapper .on_hold {
+	background-color: grey;
+}
+
+#switchboard_lite_wrapper .rotation {
+	color: red;
+	animation: flipper 2.0s linear infinite;
+}
+
+@keyframes flipper {
+    50% {
+	    transform: rotate(90deg);
+	}
+}
+
+@keyframes blinker {
+    50% {
+	    opacity: 20%;
+	}
+}
+
+@keyframes fadeout {
+    100% {
+	    opacity: 0%;
+	}
+}
+
+
+
+
+

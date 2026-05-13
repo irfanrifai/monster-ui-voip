@@ -1,0 +1,44 @@
+<div id="dialplans_container">
+	<div class="dialplans-header">
+		<div class="title">
+			Total Rules
+			<!-- <span class="count-vmboxes">{{countVMBoxes}}</span> -->
+			<span class="count-dialplans">{{countDialplans}}</span>
+		</div>
+	
+		<a class="monster-link add-dialplan">
+			<i class="fa fa-plus"></i>
+			<!-- {{i18n.vmboxes.add }} -->
+			Add Rules
+		</a>
+
+		<span class="search-box pull-right">
+			<i class="fa fa-search"></i>
+			<input type="text" class="search-query" placeholder="{{ i18n.search }}..."></input>
+		</span>
+	</div>
+
+	<div class="dialplans-grid">
+		<div class="grid-row title">
+			<!--
+			<div class="grid-cell number">{{ i18n.vmboxes.titleGrid.number }}</div>
+			<div class="grid-cell name">{{ i18n.vmboxes.titleGrid.name }}</div>
+			<div class="grid-cell owner">{{ i18n.vmboxes.titleGrid.owner }}</div>
+			<div class="grid-cell edit">{{ i18n.vmboxes.titleGrid.edit }}</div>
+			-->
+			<div class="grid-cell number">Pattern</div>
+			<div class="grid-cell name">Description</div>
+			<div class="grid-cell name">Prefix</div>
+			<div class="grid-cell owner">Suffix</div>
+			<div class="grid-cell edit">Edit</div>
+		</div>
+		<div class="vmboxes-rows">
+			<div class="empty-search-row">
+				{{ i18n.devices.noMatchingVMBoxes }}
+			</div>
+			<div class="no-devices-row">
+				{{ i18n.devices.noVMBoxesConfigured }}
+			</div>
+		</div>
+	</div>
+</div>
